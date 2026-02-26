@@ -188,4 +188,4 @@ and terms of service.
 
 ## License
 
-GPLv3
+GNUGPLv3
